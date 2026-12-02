@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>IVMS Site Plan</title>
+    <meta name="description" content="Website plan for IVMS, an integrated village management system for Acopele Cell in Amuru District.">
+    <meta name="author" content="Francis Mwaka K'naan">
+    <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="siteplan.css">
+</head>
+<body>
+    <header>
+        <h1>IVMS Site Plan</h1>
+        <p>Integrated Village Management System for Acopele Cell, Atiak Town Council, Amuru District</p>
+    </header>
+
+    <nav>
+        <a href="#name">Site name</a>
+        <a href="#purpose">Purpose</a>
+        <a href="#scenarios">Scenarios</a>
+        <a href="#colors">Colors</a>
+        <a href="#typography">Typography</a>
+        <a href="#wireframe">Wireframe</a>
+    </nav>
+
+    <main>
+        <section id="name">
+            <h2>Site Name</h2>
+            <p><strong>IVMS (Integrated Village Management System)</strong></p>
+            <p>I chose this name because it says what the site does. It keeps the records of a village in one
+                system. IVMS is short and easy to remember, and the full name is shown in the footer. The site is
+                set in Acopele Cell and uses sample data only.</p>
+            <p>Domain idea: ivms-acopele.org (I have not checked if it is available).</p>
+        </section>
+
+        <section id="purpose">
+            <h2>Site Purpose</h2>
+            <p>The site gives a village cell one place to see who lives there, how households are doing and who
+                the leaders are. It will have three pages:</p>
+            <ul>
+                <li>Home: a dashboard with totals, group counts, households needing attention and the leaders.</li>
+                <li>Directory: a list of residents that can be searched and filtered, with a profile for each person.</li>
+                <li>Register: a form to add a new resident, with a page that shows what was entered.</li>
+            </ul>
+            <p>All people in the data are made up. Only the place names are real.</p>
+        </section>
+
+        <section id="scenarios">
+            <h2>Scenarios</h2>
+            <ul>
+                <li>How many children, youth, women, men and elderly people live in Acopele Cell?</li>
+                <li>Who is the village chief of my sub-village and how can I contact them?</li>
+                <li>Which households have no latrine or no safe water and need help?</li>
+                <li>Where can I find the household details of a resident?</li>
+                <li>How do I add a new resident to the register?</li>
+            </ul>
+        </section>
+
+        <section id="colors">
+            <h2>Color Scheme</h2>
+            <p>I picked three main colors. Each one has a meaning that fits the project.</p>
+            <table>
+                <tr>
+                    <th>Color</th>
+                    <th>Hex code</th>
+                    <th>Meaning</th>
+                    <th>Where it is used</th>
+                </tr>
+                <tr>
+                    <td><span class="swatch green"></span> Green</td>
+                    <td>#2e7d32</td>
+                    <td>Community development, growth and sustainability</td>
+                    <td>Total boxes, buttons and hover effects</td>
+                </tr>
+                <tr>
+                    <td><span class="swatch navy"></span> Navy blue</td>
+                    <td>#10264d</td>
+                    <td>Technology, information management and reliability</td>
+                    <td>Header, navigation, footer and headings</td>
+                </tr>
+                <tr>
+                    <td><span class="swatch orange"></span> Orange</td>
+                    <td>#f28c1e</td>
+                    <td>Activity, accessibility and community engagement</td>
+                    <td>Active page marker, heading lines and tags</td>
+                </tr>
+                <tr>
+                    <td><span class="swatch text"></span> Dark navy</td>
+                    <td>#0f1f3d</td>
+                    <td>Easy reading</td>
+                    <td>Paragraph text</td>
+                </tr>
+                <tr>
+                    <td><span class="swatch light"></span> Soft white</td>
+                    <td>#f7f9f6</td>
+                    <td>Calm background</td>
+                    <td>Page background</td>
+                </tr>
+            </table>
+            <p>I will not use orange for small text on a light background because it is hard to read.</p>
+        </section>
+
+        <section id="typography">
+            <h2>Typography</h2>
+            <p>I will use one font, <strong>Cambria</strong>. If a device does not have it, the browser will use
+                Georgia or any serif font.</p>
+            <table>
+                <tr>
+                    <th>Font</th>
+                    <th>Used for</th>
+                </tr>
+                <tr>
+                    <td>Cambria bold</td>
+                    <td>Page titles, headings and the numbers on the dashboard</td>
+                </tr>
+                <tr>
+                    <td>Cambria regular</td>
+                    <td>Paragraphs, forms, buttons and the menu</td>
+                </tr>
+            </table>
+            <p class="sample-heading">Sample heading: Acopele Cell Dashboard</p>
+            <p>Sample text: Select a group to see its members in the directory.</p>
+        </section>
+
+        <section id="wireframe">
+            <h2>Wireframe</h2>
+            <p>These are my black and white sketches of the home page. On a small screen everything is in one
+                column and the menu opens with a hamburger button. On a large screen the menu is across the top and
+                the boxes sit side by side.</p>
+            <figure>
+                <img src="wireframe-small.webp" alt="Sketch of the home page on a small screen" width="300" height="500">
+                <figcaption>Small screen</figcaption>
+            </figure>
+            <figure>
+                <img src="wireframe-large.webp" alt="Sketch of the home page on a large screen" width="600" height="400">
+                <figcaption>Large screen</figcaption>
+            </figure>
+        </section>
+    </main>
+
+    <footer>
+        <p>IVMS Site Plan | WDD 231 Final Project</p>
+        <p>Francis Mwaka K'naan</p>
+    </footer>
+</body>
+</html>
