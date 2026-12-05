@@ -47,43 +47,36 @@
     </header>
 
     <main id="main">
-        <section class="intro">
-            <p class="crumbs">Amuru District › Atiak Town Council › Amoyokol-North Ward › Acopele Cell</p>
-            <h1>Acopele Cell Village Dashboard</h1>
-            <p class="lead">One place to see who lives in the cell, how households are doing, and who leads each
-                village.</p>
-            <p class="notice" role="note"><strong>Sample data:</strong> all residents, households and leaders shown
-                here are invented for a class project.</p>
-        </section>
+        <h1>Acopele Cell Dashboard</h1>
+        <p class="crumbs">Amuru District › Atiak Town Council › Amoyokol-North Ward › Acopele Cell</p>
+        <p class="note"><strong>Sample data:</strong> all people shown here are made up for a class project.</p>
+        <p id="load-error" hidden>Sorry, the village data could not be loaded.</p>
 
-        <p id="load-error" role="alert" hidden>Sorry, the village data could not be loaded. Please try again later.</p>
-
-        <section aria-labelledby="totals-heading">
-            <h2 id="totals-heading">At a glance</h2>
+        <section>
+            <h2>At a glance</h2>
             <ul id="totals" class="totals"></ul>
         </section>
 
-        <section aria-labelledby="categories-heading">
-            <h2 id="categories-heading">Who lives in the cell</h2>
-            <p class="hint">Select a group to see its members in the directory. One person can belong to several
-                groups.</p>
-            <ul id="categories" class="categories"></ul>
+        <section>
+            <h2>Who lives in the cell</h2>
+            <p>Select a group to see its members in the directory.</p>
+            <ul id="groups" class="groups"></ul>
         </section>
 
-        <section aria-labelledby="areas-heading">
-            <h2 id="areas-heading">Villages and sub-villages</h2>
-            <div id="areas" class="areas"></div>
+        <section>
+            <h2>Villages and sub-villages</h2>
+            <div id="villages" class="villages"></div>
         </section>
 
-        <section aria-labelledby="attention-heading">
-            <h2 id="attention-heading">Households needing attention</h2>
-            <p class="hint">Households with no latrine or an unprotected water source.</p>
+        <section>
+            <h2>Households needing attention</h2>
+            <p>These households have no latrine or an unprotected water source.</p>
             <ul id="attention" class="attention"></ul>
         </section>
 
-        <section aria-labelledby="leadership-heading">
-            <h2 id="leadership-heading">Cell leadership</h2>
-            <ul id="leadership" class="leaders"></ul>
+        <section>
+            <h2>Cell leadership</h2>
+            <ul id="leaders" class="leaders"></ul>
         </section>
     </main>
 
@@ -100,7 +93,7 @@
         <div class="footer-dev">
             <p>WDD 231 Final Project</p>
             <p>Francis Mwaka K'naan</p>
-            <p>&copy; <span id="currentyear"></span> • Sample data only</p>
+            <p>&copy; <span id="year"></span> • Sample data only</p>
             <p>Last Modification: <span id="lastModified"></span></p>
         </div>
     </footer>
